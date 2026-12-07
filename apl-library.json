@@ -1,0 +1,20 @@
+{
+  "name": "pysilero_vad",
+  "package": "pysilero-vad",
+  "version": "1.0.0",
+  "title": "مكتبة pysilero_vad — مكتبة pysilero_vad للغة APL للغة APL",
+  "description": "مكتبة pysilero_vad للغة APL. كلمات عربية للغة APL تلف حزمة pysilero_vad.",
+  "entry": "pysilero_vad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysilero-vad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysilero_vad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysilero_vad"
+}
